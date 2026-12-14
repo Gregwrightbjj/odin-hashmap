@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="340" viewBox="0 0 1600 340" role="img" aria-labelledby="title desc">
+<title id="title">Follow hat from bucket 11 to bucket 27</title>
+<desc id="desc">Before resizing, with 16 buckets, bucket 11 points to hat and then grape. After adding a thirteenth key, there are 32 buckets. Grape remains in 11 and hat moves to 27 with its navy value. Other entries are hidden.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#475569"/></marker></defs>
+<rect x="2" y="2" width="1596" height="336" rx="24" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/>
+<g font-family="system-ui,sans-serif" fill="#172554">
+  <text x="27" y="49" font-size="44" font-weight="750">Follow hat when the map grows</text>
+  <text x="27" y="85" font-size="30" fill="#475569">Add moon: 12 → 13 keys. The shelf doubles.</text>
+  <text x="1550" y="85" text-anchor="end" font-size="27" fill="#475569">Other entries hidden</text>
+  <text x="27" y="137" font-size="38" font-weight="700">Before</text><text x="27" y="173" font-size="31" fill="#475569">16 slots</text>
+  <rect x="331" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="348" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">0</text>
+<rect x="368" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="385" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">1</text>
+<rect x="405" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="422" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">2</text>
+<rect x="442" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="459" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">3</text>
+<rect x="479" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="496" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">4</text>
+<rect x="516" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="533" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">5</text>
+<rect x="553" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="570" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">6</text>
+<rect x="590" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="607" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">7</text>
+<rect x="627" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="644" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">8</text>
+<rect x="664" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="681" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">9</text>
+<rect x="701" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="718" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">10</text>
+<rect x="738" y="112" width="34" height="42" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="755" y="142" text-anchor="middle" font-size="23" font-weight="750" fill="#172554">11</text>
+<rect x="775" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="792" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">12</text>
+<rect x="812" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="829" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">13</text>
+<rect x="849" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="866" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">14</text>
+<rect x="886" y="112" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="903" y="142" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">15</text>
+  <path d="M755 155V175" stroke="#475569" stroke-width="3"/>
+  <rect x="660" y="175" width="190" height="42" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="755" y="206" text-anchor="middle" font-size="30" font-weight="700" fill="#1e3a8a">hat · navy</text>
+  <path d="M855 196H883" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="889" y="175" width="230" height="42" rx="11" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/><text x="1004" y="206" text-anchor="middle" font-size="30" font-weight="700" fill="#581c87">grape · purple</text>
+  <text x="27" y="249" font-size="38" font-weight="700">After</text><text x="27" y="285" font-size="31" fill="#475569">32 slots</text>
+  <rect x="331" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="348" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">0</text>
+<rect x="368" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="385" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">1</text>
+<rect x="405" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="422" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">2</text>
+<rect x="442" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="459" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">3</text>
+<rect x="479" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="496" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">4</text>
+<rect x="516" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="533" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">5</text>
+<rect x="553" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="570" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">6</text>
+<rect x="590" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="607" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">7</text>
+<rect x="627" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="644" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">8</text>
+<rect x="664" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="681" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">9</text>
+<rect x="701" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="718" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">10</text>
+<rect x="738" y="227" width="34" height="42" rx="5" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/><text x="755" y="257" text-anchor="middle" font-size="23" font-weight="750" fill="#172554">11</text>
+<rect x="775" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="792" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">12</text>
+<rect x="812" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="829" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">13</text>
+<rect x="849" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="866" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">14</text>
+<rect x="886" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="903" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">15</text>
+<rect x="923" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="940" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">16</text>
+<rect x="960" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="977" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">17</text>
+<rect x="997" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1014" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">18</text>
+<rect x="1034" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1051" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">19</text>
+<rect x="1071" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1088" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">20</text>
+<rect x="1108" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1125" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">21</text>
+<rect x="1145" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1162" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">22</text>
+<rect x="1182" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1199" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">23</text>
+<rect x="1219" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1236" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">24</text>
+<rect x="1256" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1273" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">25</text>
+<rect x="1293" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1310" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">26</text>
+<rect x="1330" y="227" width="34" height="42" rx="5" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="1347" y="257" text-anchor="middle" font-size="23" font-weight="750" fill="#172554">27</text>
+<rect x="1367" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1384" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">28</text>
+<rect x="1404" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1421" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">29</text>
+<rect x="1441" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1458" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">30</text>
+<rect x="1478" y="227" width="34" height="42" rx="5" fill="#e2e8f0" /><text x="1495" y="257" text-anchor="middle" font-size="23" font-weight="500" fill="#475569">31</text>
+  <path d="M755 270V286 M1347 270V286" stroke="#475569" stroke-width="3"/>
+  <rect x="640" y="286" width="230" height="42" rx="11" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/><text x="755" y="317" text-anchor="middle" font-size="30" font-weight="700" fill="#581c87">grape · purple</text>
+  <rect x="1252" y="286" width="190" height="42" rx="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="1347" y="317" text-anchor="middle" font-size="30" font-weight="700" fill="#1e3a8a">hat · navy</text>
+
+</g></svg>

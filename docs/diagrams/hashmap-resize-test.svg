@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="332" viewBox="0 0 1600 332" role="img" aria-labelledby="title desc">
+<title id="title">A row goes across. Follow one HashMap action per row.</title>
+<desc id="desc">Read each horizontal strip from left to right. Both start with 12 keys in 16 buckets. Row 1 updates hat from black to navy. There are still 12 keys and 16 buckets. Row 2 adds moon with the value silver. There are 13 keys, above the limit of 12, so the map doubles to 32 buckets.</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" markerWidth="4" markerHeight="4" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#475569"/></marker>
+</defs>
+<rect x="2" y="2" width="1596" height="328" rx="24" fill="#f8fafc" stroke="#cbd5e1" stroke-width="4"/>
+<g font-family="Arial, sans-serif" fill="#172554">
+  <text x="34" y="53" font-size="43" font-weight="700">A row goes across</text>
+  <text x="34" y="94" font-size="33">Both rows start with 12 keys in 16 buckets. The map grows above 16 × 75% = 12 keys.</text>
+  <g font-size="30" font-weight="700" fill="#475569">
+    <text x="228" y="139">What you do</text>
+    <text x="771" y="139">How many keys?</text>
+    <text x="1195" y="139">How many buckets?</text>
+  </g>
+  <rect x="25" y="153" width="1550" height="74" rx="13" fill="#eff6ff" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="25" y="239" width="1550" height="74" rx="13" fill="#dbeafe" stroke="#7693c6" stroke-width="2"/>
+  <rect x="42" y="168" width="146" height="44" rx="12" fill="#1e3a5f"/>
+  <rect x="42" y="254" width="146" height="44" rx="12" fill="#1e3a8a"/>
+  <g font-size="30" font-weight="700" fill="#ffffff">
+    <text x="66" y="201">ROW 1</text>
+    <text x="66" y="287">ROW 2</text>
+  </g>
+  <g font-size="35" font-weight="700">
+    <text x="228" y="201">Update hat: black → navy</text>
+    <text x="228" y="287">Add moon: silver</text>
+    <text x="771" y="201">12 → 12 keys</text>
+    <text x="771" y="287">12 → 13 keys</text>
+    <text x="1195" y="201">Keep 16 buckets</text>
+    <text x="1195" y="287" fill="#1e40af">Grow to 32 buckets</text>
+  </g>
+  <g stroke="#475569" stroke-width="5" marker-end="url(#arrow)">
+    <path d="M665 189H728"/><path d="M1073 189H1148"/>
+    <path d="M665 275H728"/><path d="M1073 275H1148"/>
+  </g>
+</g>
+</svg>
