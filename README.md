@@ -1,18 +1,18 @@
 # Project 16 · HashMap
 
-A **hash map** finds a value by a key, such as looking up the color for `"hat"`. It turns the key into a numbered storage slot called a **bucket**. When two keys share a slot, it compares the full keys inside that slot to find the right one. [Odin’s project](https://www.theodinproject.com/lessons/javascript-hashmap)
+A customer asks what color the hat is. You saved the answer on a card, but there are a dozen cards on your desk. Where’s the one for `hat`?
+
+You give the cards numbered cubbies. Now, when someone asks for `hat`, you use the same rule to find cubby `11`. Open it, find the card labeled `hat`, and read `navy`. That’s what a **hash map** does. `hat` is the **key**, the name you ask for. `navy` is the **value**, the answer on the card. A **bucket** is the numbered cubby. [Odin’s HashMap project](https://www.theodinproject.com/lessons/javascript-hashmap)
+
+Then you add one more item, `moon`. The map makes a bigger set of cubbies and moves the cards. The customer asks about the hat again. Can you still find it?
 
 **Project walkthrough** [Open the step-by-step guide](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-hashmap.md)
 
-[Start with one card](#start-with-one-card) · [Run locally](#run-locally) · [See the buckets](#see-the-buckets-before-and-after) · [Follow the resize test](#follow-the-resize-test) · [What the checks cover](#what-the-checks-cover)
+[Start with one card](#start-with-one-card) · [When the cards move](#when-the-cards-move) · [Run locally](#run-locally) · [Troubleshooting](#what-to-look-at-if-a-check-fails)
 
 ## Start with one card
 
-Imagine you write `hat` and `navy` on a card. `hat` is the **key**, the name you ask for. `navy` is the **value**, the answer you save. A **bucket** is the numbered slot that holds the card.
-
-1. **Save it.** `set("hat", "navy")` uses the name `hat` to calculate bucket `11` when there are 16 buckets. It puts the card there.
-2. **Find it.** `get("hat")` uses the same calculation. It opens bucket `11`, checks the names on the cards inside, and returns `"navy"` when it finds `hat`.
-3. **Handle a shared slot.** `grape` also goes in bucket `11` at that size. This is called a **collision**. The bucket holds both cards, with a link from one card to the next. The map checks the name on each card so it hands back the right color.
+**Save it.** `set("hat", "navy")` works out that `hat` goes in cubby 11 when there are 16 slots. **Find it.** `get("hat")` uses the same rule to open cubby 11, finds the card with the matching name, and reads `navy`. If `grape` is in the same cubby, both keep their own cards.
 
 To see this with one card, run the entire block below from the project folder. The shell gives the lines between the `JS` markers to Node. The module option lets those lines use `import`.
 
@@ -29,6 +29,16 @@ JS
 ~~~
 
 **This is what this does:** The first line of output shows where the map put the card. The second shows the color you get when you ask for `hat`.
+
+## When the cards move
+
+Changing `hat` to `navy` edits a card you already have. Adding `moon` gives you card 13, one over the limit of 12. The map makes 32 cubbies and works out where each saved card goes again.
+
+<a href="docs/diagrams/hashmap-hat-moves.svg"><img src="docs/diagrams/hashmap-hat-moves.svg" alt="The hat card moves from bucket 11 to bucket 27 when the map grows. The card says navy in both places." width="100%"></a>
+
+**How to read it.** Find the `hat` card on the left, then follow it to the right. The cubby number changes from **11** to **27**. The color on the card is still **navy**.
+
+The test checks both answers. Is `hat` in bucket `27`? Does `get("hat")` still return `"navy"`?
 
 ## Run locally
 
@@ -62,26 +72,6 @@ All HashMap checks passed.
 3. **Added moon.** This is a new card, so the count reaches 13. That is above the limit of 12. The map makes 32 slots and finds a new address for each saved card. The 13 cards end up in 12 occupied slots because `dog` and `lion` share bucket `28`.
 4. **Updated after growth.** The code changes the value for `moon` from `silver` to `white`. The number of cards and slots stays at 13 and 32.
 5. **All HashMap checks passed.** Node reached the end after checking lookups, removals, lists, clearing, and the extra collision example.
-
-## How a key gets a bucket number
-
-The map uses a **hash function**, a repeatable recipe for turning a name into a number. It reads the name one letter at a time. For each letter, it multiplies the running number by 31, adds the letter’s number, and uses `%` to keep the remainder after dividing by the slot count. With 16 slots, the remainder is always from 0 through 15. That makes it a number the map can use.
-
-<a href="docs/diagrams/hashmap-key-to-bucket.svg"><img src="docs/diagrams/hashmap-key-to-bucket.svg" alt="The character q has code 113. One hash step gives 113. With 16 buckets the remainder is 1, and with 32 buckets it is 17." width="100%"></a>
-
-**How to read it.** Start with the key `"q"`. JavaScript reads its character code, `113`. For this one-letter key, the running calculation is `0 × 31 + 113`. With 16 buckets, `113 = 16 × 7 + 1`, so the leftover is `1`. With 32 buckets, `113 = 32 × 3 + 17`, so it’s `17`. That’s why the map recalculates every key’s address when it grows.
-
-## See the buckets before and after
-
-<a href="docs/diagrams/hashmap-buckets.svg"><img src="docs/diagrams/hashmap-buckets.svg" alt="Before resizing, hat and grape share bucket 11. After resizing from 16 to 32 buckets, grape stays in 11 and hat moves to bucket 27 with its value navy." width="100%"></a>
-
-**How to read the drawing.** Start at bucket `11` on the top shelf. With 16 slots, it shares bucket `11` with `grape`. The arrow between the cards is the linked list’s next link. On the bottom shelf, after the map grows to 32 slots, `grape` is still in bucket `11` and `hat` is in bucket `27`. The numbers tell you where to look. Hat’s value is still `navy` because the resize moved the whole entry.
-
-## Follow the resize test
-
-<a href="docs/diagrams/hashmap-resize-test.svg"><img src="docs/diagrams/hashmap-resize-test.svg" alt="Two labeled horizontal rows. Read left to right. Row 1 updates hat from black to navy, keeps 12 keys, and keeps 16 buckets. Row 2 adds moon with the value silver, reaches 13 keys, and grows to 32 buckets." width="100%"></a>
-
-**How to read the drawing.** A **row** is one strip that goes sideways. Put your finger on **ROW 1** and move it to the right. You’ll pass three things in order: the action, the key count, and the number of buckets. A **bucket** is a numbered storage slot. **Row 1** changes the color on the existing `hat` card from `black` to `navy`. There are still 12 keys, so the map keeps its 16 slots. **Row 2** adds a new card for `moon` with the value `silver`. That’s key 13, which is above the limit of `16 × 0.75 = 12` keys. The map doubles to 32 slots and recalculates where every key goes. The test finds `hat` in bucket `27`, still holding `navy`. The test also updates `apple` alongside `hat`. Both updates leave the key count at 12.
 
 ## What the checks cover
 
