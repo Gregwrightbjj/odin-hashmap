@@ -99,3 +99,7 @@ All HashMap checks passed.
 ## Optional HashSet
 
 A **HashSet** keeps unique keys. Think of a sign-in list. Adding `a`, then `q`, then `a` again leaves two names. The set uses the same math to find a bucket and stores each key directly in that bucket’s list. The walkthrough includes the optional run block and the expected pass message.
+
+## What you just did
+
+You gave the map a way to turn a key into a bucket number and keep two cards that share a bucket. Adding `moon` grows the map from 16 to 32 buckets. Looking up `hat` afterward still gives `navy`, even though the resize moved it to bucket `27`.
